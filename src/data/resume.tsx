@@ -40,7 +40,7 @@ export const DATA = {
     social: {
       Resume: {
         name: "Resume",
-        url: "https://drive.google.com/file/d/1GY_nKWwy5RgPIDZtTZILnNRSQgBV_Kmf/view?usp=sharing",
+        url: "https://drive.google.com/file/d/1Aq3BvWEaLFpYr1vrXDtiqoJrBX__cJRb/view?usp=sharing",
         icon: NotebookIcon,
         navbar: true,
       },
@@ -75,8 +75,8 @@ export const DATA = {
         navbar: true,
       },
       Medium: {
-        name: "Send Email",
-        url: "mailto:avinashukla0704@gmail.com",
+        name: "Medium",
+        url: "https://medium.com/@avinashukla0704",
         icon: Icons.medium,
         navbar: true,
       },
@@ -137,9 +137,9 @@ export const DATA = {
 
   projects: [
     {
-      title: "Rev Bus App",
+      title: "Cebo Bus App",
       href: "#", // Replace with actual link or Play Store URL if available
-      dates: "2024",
+      dates: "2025",
       active: true,
       description:
         "Developed a smart bus tracking and route management mobile application with real-time location updates and route planning. Integrated WebView and dynamic route rendering to enhance fleet monitoring and commuter experience.",
@@ -154,7 +154,12 @@ export const DATA = {
       links: [
         {
           type: "Website",
-          href: "https://www.rev.travel/", // Replace with demo or store link
+          href: "https://www.cebo.in/", // Replace with demo or store link
+          icon: <Icons.globe className="size-3" />,
+        },
+        {
+          type: "Video",
+          href: "https://drive.google.com/file/d/1xUA0ZM1Og46mQQ43AVxilDeo1ffCvmox/view?usp=sharing", // Replace with real URL if available
           icon: <Icons.globe className="size-3" />,
         },
       ],
@@ -185,7 +190,7 @@ export const DATA = {
         },
         {
           type: "Website",
-          href: "#", // Replace with real URL if available
+          href: "https://scribeai.dev/", // Replace with real URL if available
           icon: <Icons.globe className="size-3" />,
         },
       ],
