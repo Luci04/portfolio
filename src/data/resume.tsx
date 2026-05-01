@@ -10,7 +10,7 @@ export const DATA = {
   description:
     "Full-Stack Engineer passionate about solving real-world problems with clean, scalable code.",
   summary:
-    "With over 2 years of professional experience, I specialize in delivering scalable web and mobile solutions using React, Node.js, and AWS. I’ve worked on everything from Chrome extensions and real-time games to production-ready SaaS platforms and cross-platform mobile apps. I also write about JavaScript and React on Medium and contribute to open-source projects.",
+    "With over 3.5 years of professional experience, I specialize in delivering scalable web and mobile solutions using React, Node.js, and AWS. I’ve worked on everything from Chrome extensions and real-time games to production-ready SaaS platforms and cross-platform mobile apps. I also write about JavaScript and React on Medium and contribute to open-source projects.",
   avatarUrl: "/me.jpg",
   skills: [
     "React",
@@ -85,6 +85,19 @@ export const DATA = {
 
   work: [
     {
+      company: "Vroom",
+      href: "",
+      badges: [],
+      location: "Pune, Maharashtra",
+      title: "Software Engineer 2",
+      logoUrl:
+        "https://play-lh.googleusercontent.com/pOZRad2oRQMn1tDrlTcF8GUZo5CL1Q2yukz9zmiG4vYRfo2aOEfLcv9RbNohQOqy5g8=w240-h480-rw",
+      start: "June 2023",
+      end: "Present",
+      description:
+        "I worked as a Software Engineer where I scaled and optimized React Native applications to improve performance and stability, while building and deploying robust Node.js backend services on AWS. I developed real-time REST APIs, integrated multi-region payment systems, and implemented an AI-powered validation solution to automate operations. I also enhanced application security and owned end-to-end CI/CD pipelines, ensuring faster and more reliable releases across mobile and backend platforms.",
+    },
+    {
       company: "Onelab Ventures",
       href: "",
       badges: [],
@@ -93,7 +106,7 @@ export const DATA = {
       logoUrl:
         "https://tts-website-images.s3.ap-south-1.amazonaws.com/fabicon-tts.png",
       start: "June 2023",
-      end: "Present",
+      end: "Oct 2025",
       description:
         "Built and deployed scalable React/Next.js apps on AWS, reducing load time by 33%. Created a high-accuracy transcription Chrome extension, developed InteliDoc from scratch, integrated Azure Blob with Node.js microservices, and led CI/CD pipeline setup using Docker and GitHub Actions.",
     },
@@ -116,7 +129,7 @@ export const DATA = {
       location: "Bhilai, Chhattisgarh",
       title: "Full-Stack Developer Intern",
       logoUrl:
-        "https://riverhousetechnologies.com/wp-content/uploads/2021/09/cropped-Riverhouse-Logo-Icon-Light-1.png",
+        "https://riverhousetechnologies.com/assets/RiverhouseLogo1-D6tns7Kv.png",
       start: "June 2021",
       end: "December 2021",
       description:
@@ -139,7 +152,7 @@ export const DATA = {
     {
       title: "Cebo Bus App",
       href: "#", // Replace with actual link or Play Store URL if available
-      dates: "2025",
+      dates: "2026",
       active: true,
       description:
         "Developed a smart bus tracking and route management mobile application with real-time location updates and route planning. Integrated WebView and dynamic route rendering to enhance fleet monitoring and commuter experience.",
@@ -153,18 +166,83 @@ export const DATA = {
       ],
       links: [
         {
-          type: "Website",
-          href: "https://www.cebo.in/", // Replace with demo or store link
+          type: "Play-store",
+          href: "https://play.google.com/store/apps/details?id=com.ceboone", // Replace with real URL if available
           icon: <Icons.globe className="size-3" />,
         },
         {
-          type: "Video",
-          href: "https://drive.google.com/file/d/1xUA0ZM1Og46mQQ43AVxilDeo1ffCvmox/view?usp=sharing", // Replace with real URL if available
+          type: "Website",
+          href: "https://www.cebo.in/", // Replace with demo or store link
           icon: <Icons.globe className="size-3" />,
         },
       ],
       image: "", // Add a screenshot or illustration if available
       video: "", // Optional: You can add a screen recording or demo link
+    },
+    {
+      title: "Vroom Driver & Parent App",
+      href: "#", // Replace with actual link or Play Store URL if available
+      dates: "2026",
+      active: true,
+      description:
+        "Developed VoomRide, a family-focused ride-hailing platform that enables safe and reliable transportation for children, featuring vetted female drivers, real-time GPS tracking with live video streaming, and flexible ride scheduling for parents.",
+      technologies: [
+        "React Native",
+        "Node.js",
+        "MongoDB",
+        "Socket.io",
+        "WebView",
+        "Express.js",
+        "AWS",
+      ],
+      links: [
+        {
+          type: "Play-store Driver",
+          href: "https://play.google.com/store/apps/details?id=com.voom.driver", // Replace with real URL if available
+          icon: <Icons.globe className="size-3" />,
+        },
+        {
+          type: "Play-store Parent",
+          href: "https://play.google.com/store/apps/details?id=com.voom.parent", // Replace with demo or store link
+          icon: <Icons.globe className="size-3" />,
+        },
+        {
+          type: "App-store Driver",
+          href: "https://apps.apple.com/jo/app/voom-ride-driver/id6475686140", // Replace with real URL if available
+          icon: <Icons.globe className="size-3" />,
+        },
+        {
+          type: "App-store Parent",
+          href: "https://apps.apple.com/jo/app/voom-ride/id6477778382", // Replace with demo or store link
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "", // Add a screenshot or illustration if available
+      video: "", // Optional: You can add a screen recording or demo link
+    },
+    {
+      title: "BlockSite",
+      href: "#", // Replace with Chrome Web Store link
+      dates: "2026",
+      active: true,
+      description:
+        "Built a lightweight Chrome extension to block distracting websites and improve user productivity. Implemented a customizable block list with instant URL filtering, enabling users to reduce distractions and stay focused during work or study sessions.",
+      technologies: [
+        "JavaScript",
+        "React",
+        "Chrome Extension API",
+        "HTML",
+        "CSS",
+      ],
+      links: [
+        {
+          type: "Chrome Store",
+          href: "https://chromewebstore.google.com/detail/blocksite/bggpghhpmdhmgpcaoncnjakckiflgecm?authuser=1&hl=en", // Add Chrome Web Store link
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "",
+      video: "", // Add demo video if available
     },
 
     {
