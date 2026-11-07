@@ -5,6 +5,7 @@ import { DATA } from "@/data/resume";
 import { cn } from "@/lib/utils";
 import type { Metadata } from "next";
 import { Inter as FontSans } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
 
 const fontSans = FontSans({
@@ -70,6 +71,12 @@ export default function RootLayout({
         />
         <meta property="og:url" content="https://avinash-port.netlify.app/" />
         <meta property="og:type" content="website" />
+        <Script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7317318593914035"
+          crossOrigin="anonymous"
+          strategy="beforeInteractive"
+        />
       </head>
 
       <body
