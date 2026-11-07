@@ -71,6 +71,10 @@ export default function RootLayout({
         />
         <meta property="og:url" content="https://avinash-port.netlify.app/" />
         <meta property="og:type" content="website" />
+        <meta
+          name="google-adsense-account"
+          content="ca-pub-7317318593914035"
+        />
         <Script
           async
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7317318593914035"
