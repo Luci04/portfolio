@@ -13,20 +13,67 @@ const fontSans = FontSans({
   variable: "--font-sans",
 });
 
+const siteTitle = `${DATA.name} | Full-Stack Engineer`;
+const siteDescription =
+  "Full-Stack Engineer with 3.5+ years of experience building scalable web and mobile products with React, Node.js, and AWS. Explore work experience, projects, and contact details.";
+
 export const metadata: Metadata = {
   metadataBase: new URL(DATA.url),
   title: {
-    default: DATA.name,
+    default: siteTitle,
     template: `%s | ${DATA.name}`,
   },
-  description: DATA.description,
+  description: siteDescription,
+  applicationName: `${DATA.name} Portfolio`,
+  authors: [{ name: DATA.name, url: DATA.url }],
+  creator: DATA.name,
+  publisher: DATA.name,
+  keywords: [
+    DATA.name,
+    "Full-Stack Engineer",
+    "Full Stack Developer",
+    "React",
+    "React Native",
+    "Node.js",
+    "Next.js",
+    "AWS",
+    "TypeScript",
+    "Portfolio",
+    "Pune",
+  ],
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
-    title: `${DATA.name}`,
-    description: DATA.description,
+    title: siteTitle,
+    description: siteDescription,
     url: DATA.url,
-    siteName: `${DATA.name}`,
+    siteName: `${DATA.name} Portfolio`,
     locale: "en_US",
     type: "website",
+    images: [
+      {
+        url: "/og.png",
+        width: 1200,
+        height: 630,
+        alt: `${DATA.name} — Full-Stack Engineer`,
+        type: "image/png",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: siteTitle,
+    description: siteDescription,
+    creator: "@offi_beat",
+    images: [
+      {
+        url: "/og.png",
+        width: 1200,
+        height: 630,
+        alt: `${DATA.name} — Full-Stack Engineer`,
+      },
+    ],
   },
   robots: {
     index: true,
@@ -39,14 +86,32 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
-  twitter: {
-    title: `${DATA.name}`,
-    card: "summary_large_image",
+  icons: {
+    icon: "/favicon.ico",
+    apple: "/apple-icon.png",
   },
-  verification: {
-    google: "",
-    yandex: "",
+};
+
+const personJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: DATA.name,
+  url: DATA.url,
+  image: `${DATA.url}/me.jpg`,
+  jobTitle: "Full-Stack Engineer",
+  description: DATA.description,
+  email: DATA.contact.email,
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Pune",
+    addressCountry: "IN",
   },
+  sameAs: [
+    DATA.contact.social.GitHub.url,
+    DATA.contact.social.LinkedIn.url,
+    DATA.contact.social.X.url,
+    DATA.contact.social.Medium.url,
+  ],
 };
 
 export default function RootLayout({
@@ -57,20 +122,6 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
-        <meta
-          property="og:title"
-          content="Avinash Shukla - Full Stack Developer"
-        />
-        <meta
-          property="og:description"
-          content="Explore my portfolio, projects, and blog articles on web and mobile development."
-        />
-        <meta
-          property="og:image"
-          content="https://avinash-port.netlify.app/thumbnail.png"
-        />
-        <meta property="og:url" content="https://avinash-port.netlify.app/" />
-        <meta property="og:type" content="website" />
         <meta
           name="google-adsense-account"
           content="ca-pub-7317318593914035"
@@ -89,6 +140,10 @@ export default function RootLayout({
           fontSans.variable
         )}
       >
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+        />
         <ThemeProvider attribute="class" defaultTheme="light">
           <TooltipProvider delayDuration={0}>
             {children}

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>OG Card</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html,
+      body {
+        width: 1200px;
+        height: 630px;
+        overflow: hidden;
+        background: #070709;
+        color: #fafafa;
+        font-family: "Avenir Next", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      }
+
+      .card {
+        position: relative;
+        width: 1200px;
+        height: 630px;
+        padding: 64px 72px;
+        background:
+          radial-gradient(circle at 88% 18%, rgba(169, 124, 248, 0.22), transparent 32%),
+          radial-gradient(circle at 12% 88%, rgba(253, 204, 146, 0.12), transparent 28%),
+          #070709;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      .top {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 48px;
+      }
+
+      .eyebrow {
+        color: #a1a1aa;
+        font-size: 28px;
+        font-weight: 500;
+        letter-spacing: -0.02em;
+        margin-bottom: 8px;
+      }
+
+      h1 {
+        font-size: 84px;
+        line-height: 0.95;
+        letter-spacing: -0.05em;
+        font-weight: 700;
+      }
+
+      .role {
+        margin-top: 22px;
+        font-size: 32px;
+        font-weight: 600;
+        letter-spacing: -0.03em;
+        color: #f4f4f5;
+      }
+
+      .summary {
+        margin-top: 16px;
+        max-width: 720px;
+        font-size: 24px;
+        line-height: 1.4;
+        color: #a1a1aa;
+      }
+
+      .photo {
+        width: 196px;
+        height: 196px;
+        border-radius: 999px;
+        object-fit: cover;
+        border: 3px solid rgba(255, 255, 255, 0.16);
+        box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
+        flex-shrink: 0;
+      }
+
+      .bottom {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        gap: 24px;
+      }
+
+      .skills {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+
+      .skill {
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        background: rgba(255, 255, 255, 0.05);
+        color: #e4e4e7;
+        border-radius: 999px;
+        padding: 8px 14px;
+        font-size: 18px;
+        font-weight: 500;
+      }
+
+      .meta {
+        text-align: right;
+        color: #a1a1aa;
+        font-size: 20px;
+        line-height: 1.45;
+      }
+
+      .meta strong {
+        display: block;
+        color: #fafafa;
+        font-size: 22px;
+        font-weight: 600;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="top">
+        <div>
+          <div class="eyebrow">Hi, I'm</div>
+          <h1>Avinash<br />Shukla</h1>
+          <div class="role">Full-Stack Engineer</div>
+          <p class="summary">
+            Building scalable web and mobile products with React, Node.js, and
+            AWS. 3.5+ years of experience shipping clean, production-ready
+            software.
+          </p>
+        </div>
+        <img class="photo" src="../public/me.jpg" alt="Avinash Shukla" />
+      </div>
+      <div class="bottom">
+        <div class="skills">
+          <span class="skill">React</span>
+          <span class="skill">React Native</span>
+          <span class="skill">Node.js</span>
+          <span class="skill">Next.js</span>
+          <span class="skill">AWS</span>
+          <span class="skill">TypeScript</span>
+        </div>
+        <div class="meta">
+          <strong>Pune, India</strong>
+          avinashukla.online
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

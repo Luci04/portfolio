@@ -4,7 +4,7 @@ import { HomeIcon, NotebookIcon } from "lucide-react";
 export const DATA = {
   name: "Avinash Shukla",
   initials: "AS",
-  url: "https://avinashshukla.tech",
+  url: "https://avinashukla.online",
   location: "Pune, India",
   locationLink: "https://www.google.com/maps/place/pune",
   description:
