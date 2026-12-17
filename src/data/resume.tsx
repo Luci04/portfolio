@@ -150,6 +150,32 @@ export const DATA = {
 
   projects: [
     {
+      title: "RAG with Gemini",
+      href: "https://github.com/Luci04/RAG-with-Gemini",
+      dates: "2026",
+      active: true,
+      description:
+        "Built a multi-tenant RAG SaaS that ingests PDFs and images through an async BullMQ pipeline (upload, queue, OCR/chunk, embed, Qdrant), using Tesseract OCR for scanned files. Grounded Q&A with Gemini embeddings and the LLM returns clickable PDF-page and image source citations, with Clerk auth, per-user vector scoping, MongoDB chat history, and read-only chat sharing.",
+      technologies: [
+        "Next.js",
+        "Express",
+        "BullMQ",
+        "Qdrant",
+        "MongoDB",
+        "Gemini",
+        "Clerk",
+      ],
+      links: [
+        {
+          type: "GitHub",
+          href: "https://github.com/Luci04/RAG-with-Gemini",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "",
+      video: "",
+    },
+    {
       title: "Cebo Bus App",
       href: "#", // Replace with actual link or Play Store URL if available
       dates: "2026",
